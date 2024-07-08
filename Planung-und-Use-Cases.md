@@ -1,0 +1,24 @@
+# Planung und Use Cases
+
+## Idee und Ziel unseres Projekts
+Als wir das Thema Business-Trips bekommen haben, war für uns schnell klar, dass wir uns mit Flügen beschäftigen möchten. Nach kurzer Zeit stand fest, dass wir eine Webseite erstellen wollen, auf der Benutzer Flüge anschauen und speichern können.
+
+## Use Cases
+* Der Benutzer soll alle Flüge anschauen können.
+* Der Benutzer soll die angezeigten Flüge filtern können.
+* Der Benutzer soll Flüge speichern können.
+* Der Benutzer soll gespeicherte Flüge anschauen können. Dazu muss er den Flügen einen Titel geben.
+* Der Benutzer soll gespeicherte Flüge verwalten können. Er soll den Titel bearbeiten und Flüge löschen können.
+
+## Planung
+Das Ziel ist es, die Webseite in zwei Teile aufzuteilen. Erstens eine Seite, wo der Benutzer die Flüge anschauen und speichern kann. Zweitens eine Seite, wo der Benutzer seine gespeicherten Flüge sieht und die er dort bearbeiten kann.
+
+## Hilfsmittel
+Wir möchten für unsere Webseite Prime REACT und Prime Flex verwenden.
+
+### Sketch der Webseite
+
+<img src="https://github.com/LoLo-work/Flights/assets/144774617/6463a51d-887c-480c-81cd-e1f4b12bb0a5" width="auto" height="350" />
+
+<img src="https://github.com/LoLo-work/Flights/assets/144774617/9235fc2c-d851-4c8d-a2ea-8d2084249ffd" width="500" height="auto" />
+
